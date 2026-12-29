@@ -10,14 +10,17 @@
 
 **POOL PARTY　★　BUILD 001　★　v0.1.11**
 
+**[Phone installation instructions](#phone-playtest)**
+
+<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.11/Hold-My-Beer.apk"><img src="download-apk.svg" width="440" alt="Download Android APK — Android 8+ · Test build"></a><br>
+<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.11/Hold-My-Beer-unsigned.ipa"><img src="download-ipa.svg" width="440" alt="Download iPhone IPA — iOS 16+ · Unsigned · Signing required"></a>
+
 Pick your ramp height. Set the angle. Hit **Hold My Beer**.  
 Can you stick the landing on a floating bullseye?
 
 <a href="https://calke96861.github.io/Hold-My-Beer-Releases/play/"><img src="RiderReady.png" width="32%" alt="The rider lines up for the jump"></a>
 <a href="https://calke96861.github.io/Hold-My-Beer-Releases/play/"><img src="Flip.png" width="32%" alt="Mid-flip above the backyard pool"></a>
 <a href="https://calke96861.github.io/Hold-My-Beer-Releases/play/"><img src="Wipeout.png" width="32%" alt="A spectacular wipeout"></a>
-
-**[Play in browser](https://calke96861.github.io/Hold-My-Beer-Releases/play/)　·　[Android APK](https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.11/Hold-My-Beer.apk)　·　[Unsigned iPhone IPA](https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.11/Hold-My-Beer-unsigned.ipa)**
 
 </div>
 

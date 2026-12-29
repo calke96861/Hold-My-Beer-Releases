@@ -16,14 +16,14 @@ nav button,.reel button{background:#061931d9;border:1px solid #ffe2a5;border-rad
 h1{margin:0 auto 4px;width:min(41vw,512px);filter:drop-shadow(0 8px 0 #03132688)}
 .sash{position:relative;margin:0 auto 30px;transform:rotate(-3deg);width:min(41vw,510px);filter:drop-shadow(0 6px 0 #06142c)}
 .sash:before{content:'';position:absolute;inset:14% -7% -11%;background:#aa1327;clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%);z-index:-1}
-.sash b,h2,h3,.play,.downloads a,figcaption{font-family:Impact,"Arial Black",system-ui,sans-serif;font-weight:1000;text-transform:uppercase;letter-spacing:.025em}
+.sash b,h2,h3,.play,figcaption{font-family:Impact,"Arial Black",system-ui,sans-serif;font-weight:1000;text-transform:uppercase;letter-spacing:.025em}
 .sash b{display:block;background:radial-gradient(circle,#fffddd 2px,#ffd361 3px,transparent 4px) 0 0/18px 12px repeat-x,radial-gradient(circle,#fffddd 2px,#ffd361 3px,transparent 4px) 0 100%/18px 12px repeat-x,linear-gradient(#ff4826,#cc0827);border:2px solid #ffcd63;border-radius:7px;font-size:clamp(20px,2.6vw,34px);font-style:italic;line-height:1.1;padding:14px 0;text-shadow:2px 3px #800723;animation:chase 1.2s linear infinite}
 @keyframes chase{to{background-position:18px 0,-18px 100%,0 0}}
 .play{display:inline-block;font-size:clamp(20px,2vw,28px);color:#101d38;background:linear-gradient(#fff88d,#ffb40c);padding:11px 8%;border:3px solid #fff6c7;border-radius:18px;box-shadow:0 6px #cc5b07,0 10px #03162a,0 0 32px #ffac1744;transform:skew(-6deg)}
-.downloads{max-width:470px;margin:28px auto 10px;gap:10px}
-.downloads a{background:#081d3aeb;border:2px solid #6ddaff;border-radius:12px;font-size:clamp(15px,1.5vw,19px);flex:1;padding:9px 2px;color:#fff;box-shadow:0 4px #020c21}
-small{display:block;font:600 12px/1.4 system-ui;letter-spacing:0;text-transform:none;color:#aee6ff}
-.help{font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.help{display:block;width:fit-content;margin:19px auto 8px;padding:6px;font-size:16px;font-weight:800;text-decoration:underline;text-underline-offset:4px}
+.downloads{max-width:440px;margin:auto;flex-direction:column;gap:8px}
+.downloads a{display:block;width:100%;border-radius:999px;transition:filter .16s;translate:none}
+.downloads a:focus-visible{outline:3px solid white;outline-offset:3px}
 main{background:radial-gradient(ellipse at top,#174c7d,transparent 65%)}
 .trim{height:22px;border-block:4px solid #fff5d5;background:repeating-linear-gradient(-60deg,#df1632 0 24px,#fff5d5 24px 48px)}
 h2{color:#ffdb5d;font-size:clamp(18px,3.5vw,44px);font-style:italic;text-shadow:0 3px #a02516,0 6px #051426;margin:24px auto}
@@ -47,14 +47,11 @@ header{padding:10px 3%}nav{gap:5px}strong{font-size:11px;letter-spacing:1px;gap:
 .art{width:100%;height:min(87vw,435px);background-position:center,center 7%;mask-image:linear-gradient(black 60%,transparent)}
 .bill{width:100%;padding:0 9px 24px;margin:max(100px,min(48vw,245px)) auto 0}
 h1{width:min(78vw,350px);margin-bottom:-3px}.sash{width:min(77vw,350px);margin-bottom:21px}.sash b{font-size:clamp(18px,5.6vw,25px)}
-.downloads{margin-top:22px;gap:6px}.downloads a{font-size:14px}small{font-size:10px}.help{font-size:12px}
 .reel button{position:absolute;left:1%;width:37px;font-size:31px}.reel #next{right:1%;left:auto}figure{width:92%}
 .games .row{display:block}.games a{display:block;margin-bottom:12px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none}}
 .art{top:62px;height:calc(100% - 62px);background-position:center,center top}
-.downloads{align-items:stretch}
-.downloads a{display:flex;flex-direction:column;justify-content:center}
 @media(max-width:760px){
 .art{top:49px;height:min(87vw,435px)}
 .bill{margin-top:min(54vw,265px)}
