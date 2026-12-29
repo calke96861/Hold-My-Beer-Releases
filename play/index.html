@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><title>Hold My Beer • Pool Party</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#071c34;color:#fff5d8;font:700 18px system-ui;overflow:hidden;text-align:center;touch-action:none}
+main{position:fixed;inset:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);display:grid;place-items:center}
+canvas{width:min(100%,215dvh);height:min(100%,70vw);outline:none;display:block;grid-area:1/1}
+section,aside{grid-area:1/1;z-index:2;padding:1em}b{font:italic 1000 clamp(30px,7vw,76px) system-ui;letter-spacing:-.06em;color:#ffcc38;text-shadow:0 5px #b93d26}
+progress{display:block;margin:18px auto;accent-color:#ffca28;width:min(350px,80vw)}aside{display:none}
+@media(orientation:portrait){aside{display:grid;background:#071c34;place-content:center;position:fixed;inset:0;z-index:4}}
+</style>
+<main><canvas tabindex="0" id="game" aria-label="Pool Party stunt game"></canvas><section id="load"><b>HOLD MY BEER</b><progress max="1" value="0"></progress><div id="msg">Filling the pool…</div></section><aside><b>Turn your phone</b><p>Play in landscape to see the whole jump.</p></aside></main>
+<script src="Play.loader.js"></script>
+<!--bundled-->
+<script>
+const canvas=document.querySelector('canvas'),load=document.querySelector('#load'),msg=document.querySelector('#msg')
+function fail(e){console.error(e);load.hidden=false;msg.textContent='Could not start the game. Try a current browser with WebGL 2. '+String(e).slice(0,130);document.title='Game load failed'}
+const source=name=>window.files?.[name]||name
+const config={companyName:'Explosive Designs Game Studio',productName:'Hold My Beer',productVersion:'0.1.11',devicePixelRatio:Math.min(1.35,window.devicePixelRatio||1),dataUrl:source('Play.data'),frameworkUrl:source('Play.framework.js'),codeUrl:source('Play.wasm'),streamingAssetsUrl:'StreamingAssets',showBanner:(s,t)=>t==='error'?fail(s):console.warn(s)}
+createUnityInstance(canvas,config,p=>{document.querySelector('progress').value=p;if(p>.85)msg.textContent='Checking the brakes…'}).then(instance=>{load.hidden=true;canvas.focus();document.title='Pool Party • Ready';window.player=instance}).catch(fail)
+</script></html>
