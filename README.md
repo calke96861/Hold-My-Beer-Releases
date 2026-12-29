@@ -8,25 +8,35 @@
 
 # All gas, no brakes!
 
-**POOL PARTY　★　BUILD 001　★　v0.1.11**
+**BACKYARD MAYHEM　★　BUILD 001　★　v0.1.16**
 
 **[Phone installation instructions](#phone-playtest)**
 
-<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.11/Hold-My-Beer.apk"><img src="download-apk.svg" width="440" alt="Download Android APK — Android 8+ · Test build"></a><br>
-<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.11/Hold-My-Beer-unsigned.ipa"><img src="download-ipa.svg" width="440" alt="Download iPhone IPA — iOS 16+ · Unsigned · Signing required"></a>
+<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.16/Hold-My-Beer.apk"><img src="download-apk.svg" width="440" alt="Download Android APK — Android 8+ · Test build"></a><br>
+<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.16/Hold-My-Beer-unsigned.ipa"><img src="download-ipa.svg" width="440" alt="Download iPhone IPA — iOS 16+ · Unsigned · Signing required"></a>
 
 Pick your ramp height. Set the angle. Hit **Hold My Beer**.  
-Can you stick the landing on a floating bullseye?
+Five courses. Six optional modifiers. One floating bullseye.
 
-<a href="https://calke96861.github.io/Hold-My-Beer-Releases/play/"><img src="RiderReady.png" width="32%" alt="The rider lines up for the jump"></a>
+<a href="https://calke96861.github.io/Hold-My-Beer-Releases/play/"><img src="Headwind.png" width="32%" alt="Scarlet range flag above the backyard pool"></a>
 <a href="https://calke96861.github.io/Hold-My-Beer-Releases/play/"><img src="Flip.png" width="32%" alt="Mid-flip above the backyard pool"></a>
 <a href="https://calke96861.github.io/Hold-My-Beer-Releases/play/"><img src="Wipeout.png" width="32%" alt="A spectacular wipeout"></a>
 
 </div>
 
+### Backyard Mayhem
+
+Start with **Pool Party**, roll off a second ramp in **Double Trouble**, bounce on **Trampoline**, clear the pickets in **Fence Negotiations** or bring a cake home intact in **Special Delivery**.
+
+Choose **Modifiers → Hold Onto Your Hat** to turn on wind. The red flag flies right in a tailwind and left in a headwind. Try Choppy Water, Locked Ramp, Slippery When Wet, Shrinking Target or Questionable Decisions for a surprise each round.
+
+Choose **Pass the phone** for 2–8 players. Everyone gets three turns. Best landing wins, with a separate Chaos award for wipeouts.
+
+<img src="ReadyWind.jpg" width="49%" alt="A tailwind blows the flag right"> <img src="Rules.jpg" width="49%" alt="Modifier selection menu">
+
 ### Going for the extra 250 points?
 
-Drag left to lift the nose or right to drop it. On a keyboard, use the arrow keys. Pull off a full flip, land within 35° of upright and stay on the target for the bonus.
+Drag left to lift the nose or right to drop it. On a keyboard, use the arrow keys. Pull off a full flip, land within 35° of upright and stay on the target for the bonus. Link a flip on each jump in Double Trouble or Trampoline for 600 style points.
 
 ### Phone playtest
 

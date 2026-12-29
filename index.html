@@ -1,39 +1,44 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Hold My Beer • Pool Party | Explosive Designs Game Studio</title>
+<title>Hold My Beer • Backyard Mayhem | Explosive Designs Game Studio</title>
 <meta name="description" content="All gas, no brakes! Aim for the floating bullseye. Play Hold My Beer in your browser or grab the phone playtest.">
 <meta property="og:title" content="Hold My Beer • Can you stick the landing?">
 <meta property="og:description" content="All gas, no brakes! Challenge a friend to beat your best backyard stunt.">
-<meta property="og:image" content="https://calke96861.github.io/Hold-My-Beer-Releases/IntroStuntPoster.png">
+<meta property="og:image" content="https://calke96861.github.io/Hold-My-Beer-Releases/IntroStuntPoster.png?v=016">
 <meta name="theme-color" content="#0b233e"><link rel="icon" href="icon.png">
-<link rel="stylesheet" href="show.css"></head>
+<link rel="stylesheet" href="show.css?v=016"></head>
 <body>
 <section class="poster">
 <div class="art"></div><canvas aria-hidden="true"></canvas>
-<header><strong><img src="icon.png" alt=""> POOL PARTY</strong><nav><button id="motion" aria-label="Pause effects">Ⅱ</button><button id="music">♫ Theme</button><button id="share">Share ↗</button></nav></header>
+<header><strong><img src="icon.png" alt=""> BACKYARD MAYHEM</strong><nav><button id="motion" aria-label="Pause effects">Ⅱ</button><button id="music">♫ Theme</button><button id="share">Share ↗</button></nav></header>
 <div class="bill">
 <h1><img src="Title.png" alt="Hold My Beer"></h1>
 <div class="sash"><b>All gas, no brakes!</b></div>
 <a class="play" href="./play/">▶ &nbsp; Play in browser</a>
 <a class="help" href="#install">Playtest info &amp; installation ↓</a>
 <div class="row downloads">
-<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.11/Hold-My-Beer.apk"><img src="download-apk.svg" width="440" alt="Download Android APK — Android 8+ · Test build"></a>
-<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.11/Hold-My-Beer-unsigned.ipa"><img src="download-ipa.svg" width="440" alt="Download iPhone IPA — iOS 16+ · Unsigned · Signing required"></a>
+<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.16/Hold-My-Beer.apk"><img src="download-apk.svg" width="440" alt="Download Android APK — Android 8+ · Test build"></a>
+<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.16/Hold-My-Beer-unsigned.ipa"><img src="download-ipa.svg" width="440" alt="Download iPhone IPA — iOS 16+ · Unsigned · Signing required"></a>
 </div>
 </div></section>
 <main>
 <div class="trim"></div>
-<h2>★ &nbsp; The highlight reel &nbsp; ★</h2>
+<h2>★ &nbsp; Backyard Mayhem &nbsp; ★</h2>
+<p class="edition">5 courses &nbsp; ★ &nbsp; 6 modifiers &nbsp; ★ &nbsp; 2–8 players</p>
 <div class="reel">
 <button id="prev" aria-label="Previous photo">‹</button>
-<figure><img id="shot" src="Flight.png" alt="Rider flying toward the floating bullseye"><figcaption aria-live="polite"></figcaption></figure>
+<figure><img id="shot" src="Headwind.png" alt="Scarlet flag blowing left above the pool"><figcaption aria-live="polite"></figcaption></figure>
 <button id="next" aria-label="Next photo">›</button>
 </div>
 <div class="dots"></div>
 <p>Set the height and ramp angle. Hit <b>Hold My Beer</b> and aim for the bullseye. Drag left to lift the nose or right to drop it. On a keyboard, use the arrow keys.</p>
-<p><b>+250 style points</b> for a full flip if you touch down within 35° of upright and stay on target.</p>
-<section id="install"><h3>Playtest · Build 001 · v0.1.11</h3>
+<div class="features">
+<article><img loading="lazy" src="ReadyWind.jpg" alt="The red flag points right in a tailwind"><h3>Read the flag</h3><p>Pick <b>Modifiers → Hold Onto Your Hat</b>. Right means a tailwind. Left means you’ll need a little more speed.</p></article>
+<article><img loading="lazy" src="Match.jpg" alt="A player's turn in Backyard Showdown"><h3>Pass the phone</h3><p>Two to eight players get three tries each. Best landing wins. The wildest wipeout takes <b>Chaos</b>.</p></article>
+<article><img loading="lazy" src="Flip.png?v=016" alt="An upside-down stunt above the pool"><h3>Stick the flip</h3><p>Land a full flip within 35° of upright for <b>250 style points</b>. Link two on Double Trouble or Trampoline for <b>600</b>.</p></article>
+</div>
+<section id="install"><h3>Playtest · Build 001 · v0.1.16</h3>
 <details><summary>How do I play on my phone?</summary><p>For the quickest start, open the browser game in landscape and drag to lean. The app downloads bundle the Unity Web game for offline play. They need WebGL 2 and a recent system web view. The apps support tilt on compatible devices, with drag as a fallback. Physical phone testing is still pending.</p></details>
 <details><summary>What should I know before installing?</summary><p>The Android download is a debug-signed playtest APK. The iPhone IPA needs Apple signing and provisioning before installation. It won’t install directly from Safari. If you don’t have a signing setup, choose <a style="text-decoration:underline" href="./play/">Play in browser</a>.</p></details>
 </section>
@@ -42,7 +47,7 @@
 <a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="explore-legal-crime-static.svg" alt="Explore Legal Crime 2027"></a></div></section>
 </main><footer><img src="edgs.png" alt="EDGS"><b>EXPLOSIVE DESIGNS GAME STUDIO</b>Serious about having fun.</footer>
 <audio id="song" preload="none" src="BackyardBoogie.mp3"></audio>
-<script src="show.js"></script><script>
+<script src="show.js?v=016"></script><script>
 const share=document.getElementById('share'),music=document.getElementById('music'),song=document.getElementById('song')
 share.onclick=async()=>{const url=location.href.split('#')[0];try{if(navigator.share)await navigator.share({title:'Hold My Beer',text:'All gas, no brakes! Bet you can’t stick this landing.',url});else{await navigator.clipboard.writeText(url);share.textContent='Copied!';setTimeout(()=>share.textContent='Share ↗',2200)}}catch(e){if(e.name!=='AbortError')prompt('Copy the game link',url)}}
 music.onclick=async()=>{if(song.paused){try{music.textContent='Ⅱ Pause';await song.play()}catch{music.textContent='Audio unavailable'}}else song.pause()}
