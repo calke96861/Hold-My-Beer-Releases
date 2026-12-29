@@ -47,7 +47,8 @@ Open the [browser game](https://calke96861.github.io/Hold-My-Beer-Releases/play/
 ### More from the studio
 
 <a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="explore-potato-panic-static.svg" width="96%" alt="Explore Potato Panic"></a><br>
-<a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="explore-legal-crime-static.svg" width="96%" alt="Explore Legal Crime 2027"></a>
+<a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="explore-legal-crime-static.svg" width="96%" alt="Explore Legal Crime 2027"></a><br>
+<a href="https://calke96861.github.io/Potato-Panic-Releases/executive-disorder/"><img src="explore-executive-disorder.svg" width="96%" alt="Explore Executive Disorder — Coming soon"></a>
 
 <img src="edgs.png" width="145" alt="EDGS">
 
