@@ -17,7 +17,9 @@
 
 ### More from the studio
 
-<a href="https://calke96861.github.io/Executive-Disorder-Releases/"><img src="explore-executive-disorder.svg" width="32%" alt="Explore Executive Disorder — Coming soon"></a> <a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="explore-potato-panic-static.svg" width="32%" alt="Explore Potato Panic"></a> <a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="explore-legal-crime-static.svg" width="32%" alt="Explore Legal Crime 2027"></a>
+<a href="https://calke96861.github.io/Executive-Disorder-Releases/"><img src="explore-executive-disorder.svg" width="85%" alt="Explore Executive Disorder — Coming soon"></a><br>
+<a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="explore-potato-panic-static.svg" width="85%" alt="Explore Potato Panic"></a><br>
+<a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="explore-legal-crime-static.svg" width="85%" alt="Explore Legal Crime 2027"></a>
 
 Pick your ramp height. Set the angle. Hit **Hold My Beer**.  
 Five courses. Six optional modifiers. One floating bullseye.
