@@ -8,12 +8,12 @@
 
 # All gas, no brakes!
 
-**BACKYARD MAYHEM　★　BUILD 001　★　v0.1.16**
+**BACKYARD MAYHEM　★　BUILD 001　★　v0.1.17**
 
-**[Phone installation instructions](#phone-playtest)**
+**[▶ Watch the wipeout and flip](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)　·　[Phone installation instructions](#phone-playtest)**
 
-<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.16/Hold-My-Beer.apk"><img src="download-apk.svg" width="440" alt="Download Android APK — Android 8+ · Test build"></a><br>
-<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.16/Hold-My-Beer-unsigned.ipa"><img src="download-ipa.svg" width="440" alt="Download iPhone IPA — iOS 16+ · Unsigned · Signing required"></a>
+<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.17/Hold-My-Beer.apk"><img src="download-apk.svg" width="440" alt="Download Android APK — Android 8+ · ARM64 · Test build"></a><br>
+<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.17/Hold-My-Beer-unsigned.ipa"><img src="download-ipa.svg" width="440" alt="Download iPhone IPA — iOS 16+ · Unsigned · Signing required"></a>
 
 Pick your ramp height. Set the angle. Hit **Hold My Beer**.  
 Five courses. Six optional modifiers. One floating bullseye.
@@ -40,7 +40,7 @@ Drag left to lift the nose or right to drop it. On a keyboard, use the arrow key
 
 ### Phone playtest
 
-Open the [browser game](https://calke96861.github.io/Hold-My-Beer-Releases/play/) in landscape for a quick run. Both offline apps bundle Unity Web. The Android APK is test-signed. The iPhone IPA requires Apple signing and provisioning before installation. Physical phone performance and tilt are still unverified.
+Open the [browser game](https://calke96861.github.io/Hold-My-Beer-Releases/play/) in landscape for a quick run. The downloads are native Unity builds. Android requires a 64-bit ARM device. Existing playtest saves may not carry over. The Android APK is test-signed. The iPhone IPA requires Apple signing and provisioning before installation. Physical phone performance and tilt are still unverified.
 
 <div align="center">
 

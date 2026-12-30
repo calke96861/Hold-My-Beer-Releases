@@ -64,3 +64,7 @@ h1{width:min(78vw,350px);margin-bottom:-3px}.sash{width:min(77vw,350px);margin-b
 .features p{font-size:16px;margin:8px auto 18px}
 .features img{width:100%;display:block}
 @media(max-width:760px){.features{grid-template-columns:1fr;max-width:480px}.edition{font-size:14px}header strong{max-width:125px;line-height:1.05;text-align:left}}
+
+.highlights{width:min(92%,842px);margin:26px auto 42px;background:#07182d;border:3px solid #ffd148;border-radius:16px;box-shadow:0 9px #020d23;overflow:hidden}
+.highlights h3{font-size:clamp(17px,3vw,25px);font-style:italic;color:#ffd148;margin:12px auto}
+.highlights video{display:block;width:100%;height:auto;aspect-ratio:2;object-fit:contain}

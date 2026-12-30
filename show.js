@@ -23,7 +23,7 @@ function select(i,manual=true){
  if(manual) clearInterval(timer)
  frame=(i+frames.length)%frames.length
  const [file,caption,alt]=frames[frame]
- get('shot').src=file+'.png?v=016'
+ get('shot').src=file+'.png?v=017'
  get('shot').alt=alt
  document.querySelector('figcaption').textContent=caption
  dots.forEach((b,j)=>b.setAttribute('aria-pressed',frame===j))
