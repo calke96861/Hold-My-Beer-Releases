@@ -35,11 +35,23 @@ nav.edgs-links{max-width:820px;margin:42px auto}
 body footer{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
 body footer img.studio-logo{display:block;width:144px;height:auto;max-width:100%;margin:0 auto;object-fit:contain;border:0;border-radius:0}
 </style>
-</head>
+<style>
+body .poster header{background:linear-gradient(#04112cf5,#04112c85)}
+header .studio-sign .studio-type{text-shadow:0 2px 4px #071326}
+/* Studio signature, with this game's display face and palette. */
+a.studio-sign{display:inline-flex;align-items:center;justify-content:flex-start;gap:11px;white-space:nowrap;text-decoration:none;text-align:left;text-transform:none;letter-spacing:normal;vertical-align:middle}
+a.studio-sign img{display:block;width:48px;height:48px;margin:0;object-fit:contain;flex:none;border:0;border-radius:0;box-shadow:none}
+a.studio-sign .studio-type{font:900 21px/1 Impact,"Arial Black",system-ui,sans-serif;color:#fff3cd;text-transform:uppercase;letter-spacing:.015em}
+a.studio-sign .studio-type span{display:block;color:#ffbe3e;font:800 10px/1.7 system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;text-shadow:none}
+footer .studio-end{display:flex;align-items:center;flex-direction:column;gap:7px;padding:8px 0 18px;text-align:center}
+footer .studio-end em{font:italic 500 14px/1.45 system-ui,sans-serif;color:inherit;letter-spacing:normal;text-transform:none}
+@media(max-width:480px){header a.studio-sign img{width:40px;height:40px}header a.studio-sign{gap:8px}header a.studio-sign .studio-type{font-size:18px}header a.studio-sign .studio-type span{font-size:9px}}
+@media(max-width:560px){body header{flex-wrap:wrap;justify-content:center;gap:8px}body header nav{width:100%}}
+</style></head>
 <body>
 <section class="poster">
 <div class="art" role="img" aria-label="Concept art of Buck soaring over the pool in a clawfoot tub on wheels"></div><canvas aria-hidden="true"></canvas>
-<header><strong><img src="icon.png" alt=""> BACKYARD MAYHEM</strong><nav><button id="motion" aria-label="Pause effects">Ⅱ</button><button id="music">♫ Theme</button><button id="share">Share ↗</button></nav></header>
+<header><a class="studio-sign" href="#" aria-label="Explosive Designs Game Studio, back to top"><img src="edgs.png" alt="" width="48" height="48"><span class="studio-type">Explosive Designs<span>Game Studio</span></span></a><nav><button id="motion" aria-label="Pause effects">Ⅱ</button><button id="music">♫ Theme</button><button id="share">Share ↗</button></nav></header>
 <div class="bill">
 <h1><img src="Title.png" alt="Hold My Beer"></h1>
 <div class="sash"><b>All gas, no brakes!</b></div>
@@ -106,7 +118,7 @@ body footer img.studio-logo{display:block;width:144px;height:auto;max-width:100%
 <a class="edgs-game" href="https://calke96861.github.io/Core-Rush-Releases/"><img src="https://calke96861.github.io/Core-Rush-Releases/01-Powder-Pass.jpg" loading="lazy" alt="" style="object-position:50% 78%"><strong>Core Rush</strong><span>Coming soon</span></a>
 </div></nav>
 
-<footer><div><img class="studio-logo" src="edgs.png" width="144" alt="Explosive Designs Game Studio"><br><strong>EXPLOSIVE DESIGNS GAME STUDIO</strong><br><em>Serious about having fun.</em></div></footer>
+<footer><div class="studio-end"><a class="studio-sign" href="#" aria-label="Explosive Designs Game Studio, back to top"><img src="edgs.png" alt="" width="48" height="48"><span class="studio-type">Explosive Designs<span>Game Studio</span></span></a><em>Serious about having fun.</em></div></footer>
 <audio id="song" preload="none" src="BackyardBoogie.mp3"></audio>
 <script src="show.js?v=018r2"></script><script>
 const share=document.getElementById('share'),music=document.getElementById('music'),song=document.getElementById('song')
