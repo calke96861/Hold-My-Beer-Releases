@@ -7,18 +7,29 @@
 <meta property="og:description" content="All gas, no brakes! Challenge a friend to beat your best backyard stunt.">
 <meta property="og:image" content="https://calke96861.github.io/Hold-My-Beer-Releases/Buck-Airborne.jpg">
 <meta name="theme-color" content="#0b233e"><link rel="icon" href="icon.png">
-<link rel="stylesheet" href="show.css?v=clawfoot1"><style>#studio{max-width:1130px;margin:20px auto;padding:0;border:0}#studio a:focus-visible{outline:3px solid white;outline-offset:3px}@media(max-width:960px){.games .row{display:grid;max-width:530px;margin:auto;gap:6px}.games .row a{margin:0}}</style><style>
-nav.edgs-links{--accent:#ffcd38;width:min(94%,1100px);max-width:100%;margin:clamp(28px,4vw,56px) auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.7vw,22px);text-align:left}
-nav.edgs-links :is(a,div){display:flex;align-items:center;gap:clamp(10px,1.2vw,18px);padding:14px;box-sizing:border-box;min-height:102px;background:#103764;color:#fff7df;border:1px solid #41658a;border-radius:14px;text-decoration:none;box-shadow:0 4px 0 #0003;text-shadow:none;letter-spacing:normal;text-transform:none}
-nav.edgs-links div{border:0;background:#0b233e;border-radius:10px;box-shadow:none;padding:4px 12px;color:#ffcd38}
-nav.edgs-links img{display:block;width:clamp(56px,5vw,74px);height:auto;aspect-ratio:1;object-fit:cover;flex:none;border-radius:14px}
-nav.edgs-links div img{width:clamp(72px,7vw,96px);object-fit:contain}
-nav.edgs-links strong{font:italic 1000 clamp(18px,1.55vw,23px)/1.12 system-ui,sans-serif;letter-spacing:-.025em;text-wrap:balance}
-nav.edgs-links div strong{font-size:clamp(22px,2.2vw,30px)}
-nav.edgs-links em{display:block;font:700 13px/1.25 system-ui;color:var(--accent);margin-top:7px;letter-spacing:normal}
-nav.edgs-links a:is(:hover,:focus-visible){border-color:var(--accent);outline:2px solid var(--accent);outline-offset:3px}
-@media(max-width:940px){nav.edgs-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:640px){nav.edgs-links{grid-template-columns:1fr;width:94%;gap:12px}nav.edgs-links :is(a,div){padding:10px 14px;min-height:76px;gap:16px}nav.edgs-links div{justify-content:center;padding:0}nav.edgs-links em{margin-top:4px}}
+<link rel="stylesheet" href="show.css?v=clawfoot1"><style>#studio a:focus-visible{outline:3px solid white;outline-offset:3px}@media(max-width:960px){.games .row{display:grid;max-width:530px;margin:auto;gap:6px}.games .row a{margin:0}}</style><style>
+nav.edgs-links{--glow:#ffcd38;display:block;width:min(92%,1160px);margin:clamp(56px,7vw,100px) auto 54px;padding:0;border:0;text-align:left;color:#fff7e8;scroll-margin-top:30px}
+.edgs-links .edgs-head{display:flex;align-items:center;gap:24px;margin-bottom:30px}
+.edgs-links .edgs-head:after{content:"";height:1px;background:var(--glow);opacity:.48;flex:1}
+.edgs-links h2{margin:0;padding:0;color:var(--glow);font:italic 1000 clamp(28px,3.4vw,44px)/1.15 "Avenir Next",system-ui;letter-spacing:-.025em;text-shadow:none;transform:none;text-transform:uppercase}
+.edgs-links .edgs-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(20px,2vw,30px)}
+.edgs-links a.edgs-game{display:block;min-width:0;margin:0;padding:0;background:none;text-decoration:none;color:inherit;letter-spacing:normal;text-transform:none;translate:none;text-shadow:none}
+.edgs-links .edgs-game img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:12px;margin:0 0 16px;transition:filter .2s}
+.edgs-links .edgs-game strong{display:block;font:750 clamp(17px,1.5vw,21px)/1.22 system-ui;letter-spacing:-.02em;text-wrap:balance}
+.edgs-links .edgs-game span{display:block;font:500 14px/1.4 system-ui;color:var(--glow);margin-top:6px}
+.edgs-links .edgs-game:is(:hover,:focus-visible){color:var(--glow);filter:none;text-decoration:none}
+.edgs-links .edgs-game:is(:hover,:focus-visible) img{filter:brightness(1.12);outline:3px solid var(--glow);outline-offset:-3px}
+.edgs-links .edgs-controls{display:none;order:2;gap:10px}
+.edgs-links .edgs-controls button{display:grid;place-items:center;cursor:pointer;background:none;color:var(--glow);width:44px;height:44px;border-radius:50%;border:1px solid currentColor;padding:0;margin:0;font:24px/1 system-ui}
+.edgs-links .edgs-controls button:disabled{opacity:.38;cursor:default}
+@media(max-width:979px){
+.edgs-links .edgs-head{gap:12px;margin-bottom:22px}
+.edgs-links .edgs-controls:not([hidden]){display:flex}
+.edgs-links .edgs-row{grid-template-columns:none;grid-auto-columns:min(67vw,260px);grid-auto-flow:column;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 18px;scrollbar-width:thin;scrollbar-color:var(--glow) transparent}
+.edgs-links a.edgs-game{scroll-snap-align:start}
+.edgs-links a.edgs-game:focus-visible{outline-offset:-2px}
+}
+@media(max-width:400px){.edgs-links .edgs-head:after{display:none}.edgs-links .edgs-head{justify-content:space-between}.edgs-links .edgs-head h2{font-size:23px}}
 </style>
 </head>
 <body>
@@ -44,15 +55,7 @@ nav.edgs-links a:is(:hover,:focus-visible){border-color:var(--accent);outline:2p
 <a href="Jett-Launch.jpg"><img width="1672" style="height:auto" src="Jett-Launch.jpg" alt="Jett grins at a nervous Buck from the top of the ramp">“You sure about this, Jett?”</a>
 <a href="Buck-Wipeout.jpg"><img width="1672" style="height:auto" src="Buck-Wipeout.jpg" alt="A drenched Buck gives a thumbs-up while Jett laughs on the deck">The tub stuck the landing.</a>
 </div></section>
-<nav class="edgs-links" aria-label="More studio games" id="studio">
-<div><img src="https://calke96861.github.io/Back-It-Up-Releases/edgs.png" alt="Explosive Designs Game Studio"><strong>More games</strong></div>
-<a href="https://calke96861.github.io/Core-Rush-Releases/"><img src="https://calke96861.github.io/Core-Rush-Releases/01-Powder-Pass.jpg" alt="" loading="lazy" style="object-position:center 70%"><strong>Core Rush<em>Coming soon</em></strong></a>
-<a href="https://calke96861.github.io/Back-It-Up-Releases/"><img src="https://calke96861.github.io/Back-It-Up-Releases/marina.png" alt="" loading="lazy" style="object-position:center 50%"><strong>Back It Up!<em>In development</em></strong></a>
 
-<a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="https://calke96861.github.io/Potato-Panic-Releases/menu.jpg" alt="" loading="lazy" style="object-position:center 28%"><strong>Potato Panic!<em>Game show</em></strong></a>
-<a href="https://calke96861.github.io/Executive-Disorder-Releases/"><img src="https://calke96861.github.io/Executive-Disorder-Releases/scene-3.jpg" alt="" loading="lazy" style="object-position:center 40%"><strong>Executive Disorder<em>Political satire</em></strong></a>
-<a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="https://calke96861.github.io/LegalCrime2027-Releases/art/AppIcon05.png" alt="" loading="lazy" style="object-position:center 50%"><strong>Legal Crime 2027<em>Turn-based strategy</em></strong></a>
-</nav>
 <h2>★ &nbsp; Backyard Mayhem &nbsp; ★</h2>
 <p class="edition">5 courses &nbsp; ★ &nbsp; 6 modifiers &nbsp; ★ &nbsp; 2–8 players</p>
 <section class="highlights" id="highlights">
@@ -76,7 +79,29 @@ nav.edgs-links a:is(:hover,:focus-visible){border-color:var(--accent);outline:2p
 <details><summary>What should I know before installing?</summary><p>The Android download is a debug-signed playtest APK. The iPhone IPA needs Apple signing and provisioning before installation. It won’t install directly from Safari. If you don’t have a signing setup, choose <a style="text-decoration:underline" href="./play/">Play in browser</a>.</p></details>
 </section>
 
-</main><footer><img src="edgs.png" alt="EDGS"><b>EXPLOSIVE DESIGNS GAME STUDIO</b>Serious about having fun.</footer>
+</main><nav class="edgs-links" aria-label="More studio games" id="studio">
+<div class="edgs-head"><h2>More games</h2><div class="edgs-controls" hidden><button type="button" aria-label="Previous games">←</button><button type="button" aria-label="Next games">→</button></div></div>
+<div class="edgs-row">
+<a class="edgs-game" href="https://calke96861.github.io/Core-Rush-Releases/"><img src="https://calke96861.github.io/Core-Rush-Releases/01-Powder-Pass.jpg" loading="lazy" alt="" style="object-position:50% 78%"><strong>Core Rush</strong><span>Coming soon</span></a>
+<a class="edgs-game" href="https://calke96861.github.io/Back-It-Up-Releases/"><img src="https://calke96861.github.io/Back-It-Up-Releases/marina.png" loading="lazy" alt="" style="object-position:50% 45%"><strong>Back It Up!</strong><span>In development</span></a>
+
+<a class="edgs-game" href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="https://calke96861.github.io/Potato-Panic-Releases/menu.jpg" loading="lazy" alt="" style="object-position:50% 0%"><strong>Potato Panic!</strong></a>
+<a class="edgs-game" href="https://calke96861.github.io/Executive-Disorder-Releases/"><img src="https://calke96861.github.io/Executive-Disorder-Releases/scene-3.jpg" loading="lazy" alt="" style="object-position:50% 0%"><strong>Executive Disorder</strong></a>
+<a class="edgs-game" href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="https://calke96861.github.io/LegalCrime2027-Releases/art/Mulberry.jpg" loading="lazy" alt="" style="object-position:45% 50%"><strong>Legal Crime 2027</strong></a>
+</div></nav>
+<script>
+(()=>{
+ const nav=document.querySelector('.edgs-links'), row=nav.querySelector('.edgs-row'), controls=nav.querySelector('.edgs-controls')
+ const [prev,next]=controls.children
+ const update=()=>{prev.disabled=row.scrollLeft<2;next.disabled=row.scrollLeft+row.clientWidth>=row.scrollWidth-2}
+ controls.hidden=false
+ for(const [button,dir] of [[prev,-1],[next,1]])button.onclick=()=>row.scrollBy({left:dir*(row.children[1].offsetLeft-row.children[0].offsetLeft),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+ row.addEventListener('scroll',update,{passive:true})
+ window.addEventListener('resize',update)
+ update()
+})()
+</script>
+<footer><img src="edgs.png" alt="EDGS"><b>EXPLOSIVE DESIGNS GAME STUDIO</b>Serious about having fun.</footer>
 <audio id="song" preload="none" src="BackyardBoogie.mp3"></audio>
 <script src="show.js?v=017"></script><script>
 const share=document.getElementById('share'),music=document.getElementById('music'),song=document.getElementById('song')
