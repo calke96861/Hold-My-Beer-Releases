@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="IntroStuntPoster.png" width="100%" alt="Hold My Beer — A daredevil takes flight in a rocket recliner"></a><br>
+<a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="Buck-Airborne.jpg" width="100%" alt="Hold My Beer — Pool Party concept art of Buck in a flying clawfoot tub"></a><br>
 <a href="https://calke96861.github.io/Hold-My-Beer-Releases/play/"><img src="play-now.svg" width="49%" alt="Play now in your browser"></a>
 <a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="visit-site.svg" width="49%" alt="Visit the game site for music, highlights and downloads"></a>
 </p>
@@ -29,6 +29,12 @@ Five courses. Six optional modifiers. One floating bullseye.
 <a href="https://calke96861.github.io/Hold-My-Beer-Releases/play/"><img src="Wipeout.png" width="32%" alt="A spectacular wipeout"></a>
 
 </div>
+
+### Buck and Jett · Pool Party concept art
+
+<img src="Jett-Launch.jpg" width="49%" alt="Jett at the starting line"> <img src="Buck-Wipeout.jpg" width="49%" alt="Buck misses but the tub sticks the landing">
+
+[Watch the current playtest](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)
 
 ### Backyard Mayhem
 

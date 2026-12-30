@@ -68,3 +68,23 @@ h1{width:min(78vw,350px);margin-bottom:-3px}.sash{width:min(77vw,350px);margin-b
 .highlights{width:min(92%,842px);margin:26px auto 42px;background:#07182d;border:3px solid #ffd148;border-radius:16px;box-shadow:0 9px #020d23;overflow:hidden}
 .highlights h3{font-size:clamp(17px,3vw,25px);font-style:italic;color:#ffd148;margin:12px auto}
 .highlights video{display:block;width:100%;height:auto;aspect-ratio:2;object-fit:contain}
+
+/* Use the airborne painting as a continuous backdrop on wide displays. */
+.poster .art{top:0;height:100%;width:100%;mask-image:none;background:linear-gradient(90deg,transparent 29%,#06152b24 42%,#06152bdd 68%,#06152bf5),url(Buck-Airborne.jpg) 24% top / cover}
+.poster header{background:linear-gradient(#04112cee,transparent)}
+.poster .bill{width:50%}
+.concepts{width:min(94%,1130px);margin:26px auto 38px}
+.concepts h2{font-size:clamp(23px,4vw,44px);margin:0;color:#ffd058}
+.concepts p{margin:4px auto 20px;font-size:16px}
+.prints{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.prints a{background:#ffebc7;padding:6px 6px 9px;color:#172b43;box-shadow:0 7px 0 #030e20;font:bold italic clamp(17px,2vw,24px) 'Avenir Next',sans-serif;line-height:1.3}
+.prints img{margin-bottom:8px;aspect-ratio:16/9;object-fit:cover}
+.prints a:first-child{transform:rotate(-1deg)}
+.prints a:last-child{transform:rotate(1deg)}
+@media(max-width:760px){
+.poster .art{top:50px;height:56.25vw;background:linear-gradient(transparent 74%,#0e3058),url(Buck-Airborne.jpg) center / cover}
+.poster .bill{width:100%;margin-top:46vw}
+.prints{grid-template-columns:1fr;gap:22px}
+.concepts{width:90%}
+}
+@media(min-width:761px) and (max-width:1050px){.poster .art{top:36px;height:calc(100% - 36px);background-position:center,31% top}}
