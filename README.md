@@ -1,10 +1,18 @@
+<p align="center"><a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="Buck-Airborne.jpg" width="100%" alt="Hold My Beer"></a></p>
+
+<p align="center"><a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="homepage.svg" width="560" alt="Visit the Hold My Beer homepage"></a></p>
+
 <p align="center">
-<a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="Buck-Airborne.jpg" width="100%" alt="Hold My Beer — Pool Party concept art of Buck in a flying clawfoot tub"></a><br>
-<a href="https://calke96861.github.io/Hold-My-Beer-Releases/play/"><img src="play-now.svg" width="49%" alt="Play now in your browser"></a>
-<a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="visit-site.svg" width="49%" alt="Visit the game site for music, highlights and downloads"></a>
+<a href="https://calke96861.github.io/Potato-Panic-Releases/"><img width="143" src="games/Potato-Panic-Releases.svg" alt="Potato Panic"></a>
+<a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img width="143" src="games/LegalCrime2027-Releases.svg" alt="Legal Crime 2027"></a>
+<a href="https://calke96861.github.io/Executive-Disorder-Releases/"><img width="143" src="games/Executive-Disorder-Releases.svg" alt="Executive Disorder"></a>
+<a href="https://calke96861.github.io/Back-It-Up-Releases/"><img width="143" src="games/Back-It-Up-Releases.svg" alt="Back It Up!"></a>
+<a href="https://calke96861.github.io/Core-Rush-Releases/"><img width="143" src="games/Core-Rush-Releases.svg" alt="Core Rush"></a>
 </p>
 
 <div align="center">
+
+<a href="https://calke96861.github.io/Hold-My-Beer-Releases/play/"><img src="play-now.svg" width="320" alt="Play now in your browser"></a>
 
 # All gas, no brakes!
 
@@ -12,14 +20,14 @@
 
 **[▶ Watch the wipeout and flip](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)　·　[Phone installation instructions](#phone-playtest)**
 
-<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.17/Hold-My-Beer.apk"><img src="download-apk.svg" width="440" alt="Download Android APK — Android 8+ · ARM64 · Test build"></a><br>
-<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.17/Hold-My-Beer-unsigned.ipa"><img src="download-ipa.svg" width="440" alt="Download iPhone IPA — iOS 16+ · Unsigned · Signing required"></a>
+</div>
 
-### More from the studio
+<p align="center">
+<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.17/Hold-My-Beer.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
+<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.17/Hold-My-Beer-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a><br><b>iPhone IPA is unsigned. Signing required.</b>
+</p>
 
-<a href="https://calke96861.github.io/Executive-Disorder-Releases/"><img src="explore-executive-disorder.svg" width="85%" alt="Explore Executive Disorder — Coming soon"></a><br>
-<a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="explore-potato-panic-static.svg" width="85%" alt="Explore Potato Panic"></a><br>
-<a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="explore-legal-crime-static.svg" width="85%" alt="Explore Legal Crime 2027"></a>
+<div align="center">
 
 Pick your ramp height. Set the angle. Hit **Hold My Beer**.  
 Five courses. Six optional modifiers. One floating bullseye.
@@ -54,11 +62,4 @@ Drag left to lift the nose or right to drop it. On a keyboard, use the arrow key
 
 Open the [browser game](https://calke96861.github.io/Hold-My-Beer-Releases/play/) in landscape for a quick run. The downloads are native Unity builds. Android requires a 64-bit ARM device. Existing playtest saves may not carry over. The Android APK is test-signed. The iPhone IPA requires Apple signing and provisioning before installation. Physical phone performance and tilt are still unverified.
 
-<div align="center">
-
-<img src="edgs.png" width="145" alt="EDGS">
-
-**EXPLOSIVE DESIGNS GAME STUDIO**  
-Serious about having fun.
-
-</div>
+<p align="center"><img class="studio-logo" src="edgs.png" width="144" alt="Explosive Designs Game Studio"><br><strong>EXPLOSIVE DESIGNS GAME STUDIO</strong><br><em>Serious about having fun.</em></p>
