@@ -16,15 +16,15 @@
 
 # All gas, no brakes!
 
-**BACKYARD MAYHEM　★　BUILD 001　★　v0.1.18**
+**BACKYARD MAYHEM　★　BUILD 001　★　v0.1.18 R2**
 
 **[▶ Watch Buck and Jett in action](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)　·　[Phone installation instructions](#phone-playtest)**
 
 </div>
 
 <p align="center">
-<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.18/Hold-My-Beer.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
-<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.18/Hold-My-Beer-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a><br><b>iPhone IPA is unsigned. Signing required.</b>
+<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.18-r2/Hold-My-Beer.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
+<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.18-r2/Hold-My-Beer-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a><br><b>iPhone IPA is unsigned. Signing required.</b>
 </p>
 
 <div align="center">
@@ -38,13 +38,17 @@ Five courses. Six optional modifiers. One floating bullseye.
 
 </div>
 
-### New in 0.1.18 · Fence Negotiations
+### New in 0.1.18 R2 · Stick the flip
+
+Peak rotation is 30% slower. Try Buck at **10 m and 22.8°** in Pool Party. Hold a hard lean through the turn and stick the landing for **250 style points**. Look for the gold star and bullseye on your phone.
+
+### Fence Negotiations
 
 Buck hands Jett his beer. One low jump later, the fence is floating in the pool. Try **6 m and 14°** in Fence Negotiations and see where the tub ends up. Tap during Jett’s reaction for an instant retry.
 
 [![Buck passes Jett the can](PassCan.png)](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)
 
-[Watch both gameplay clips](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights) · [Build notes and file checksums](https://github.com/calke96861/Hold-My-Beer-Releases/releases/tag/v0.1.18)
+[Watch both gameplay clips](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights) · [Build notes and file checksums](https://github.com/calke96861/Hold-My-Beer-Releases/releases/tag/v0.1.18-r2)
 
 ### Pick your rider
 
