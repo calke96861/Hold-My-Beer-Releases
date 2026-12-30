@@ -15,6 +15,10 @@
 <a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.17/Hold-My-Beer.apk"><img src="download-apk.svg" width="440" alt="Download Android APK — Android 8+ · ARM64 · Test build"></a><br>
 <a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.17/Hold-My-Beer-unsigned.ipa"><img src="download-ipa.svg" width="440" alt="Download iPhone IPA — iOS 16+ · Unsigned · Signing required"></a>
 
+### More from the studio
+
+<a href="https://calke96861.github.io/Executive-Disorder-Releases/"><img src="explore-executive-disorder.svg" width="32%" alt="Explore Executive Disorder — Coming soon"></a> <a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="explore-potato-panic-static.svg" width="32%" alt="Explore Potato Panic"></a> <a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="explore-legal-crime-static.svg" width="32%" alt="Explore Legal Crime 2027"></a>
+
 Pick your ramp height. Set the angle. Hit **Hold My Beer**.  
 Five courses. Six optional modifiers. One floating bullseye.
 
@@ -43,12 +47,6 @@ Drag left to lift the nose or right to drop it. On a keyboard, use the arrow key
 Open the [browser game](https://calke96861.github.io/Hold-My-Beer-Releases/play/) in landscape for a quick run. The downloads are native Unity builds. Android requires a 64-bit ARM device. Existing playtest saves may not carry over. The Android APK is test-signed. The iPhone IPA requires Apple signing and provisioning before installation. Physical phone performance and tilt are still unverified.
 
 <div align="center">
-
-### More from the studio
-
-<a href="https://calke96861.github.io/Potato-Panic-Releases/"><img src="explore-potato-panic-static.svg" width="96%" alt="Explore Potato Panic"></a><br>
-<a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img src="explore-legal-crime-static.svg" width="96%" alt="Explore Legal Crime 2027"></a><br>
-<a href="https://calke96861.github.io/Executive-Disorder-Releases/"><img src="explore-executive-disorder.svg" width="96%" alt="Explore Executive Disorder — Coming soon"></a>
 
 <img src="edgs.png" width="145" alt="EDGS">
 
