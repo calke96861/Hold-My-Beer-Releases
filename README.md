@@ -16,15 +16,15 @@
 
 # All gas, no brakes!
 
-**BACKYARD MAYHEM　★　BUILD 001　★　v0.1.17**
+**BACKYARD MAYHEM　★　BUILD 001　★　v0.1.18**
 
-**[▶ Watch the wipeout and flip](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)　·　[Phone installation instructions](#phone-playtest)**
+**[▶ Watch Buck and Jett in action](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)　·　[Phone installation instructions](#phone-playtest)**
 
 </div>
 
 <p align="center">
-<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.17/Hold-My-Beer.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
-<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.17/Hold-My-Beer-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a><br><b>iPhone IPA is unsigned. Signing required.</b>
+<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.18/Hold-My-Beer.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
+<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.18/Hold-My-Beer-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a><br><b>iPhone IPA is unsigned. Signing required.</b>
 </p>
 
 <div align="center">
@@ -37,6 +37,20 @@ Five courses. Six optional modifiers. One floating bullseye.
 <a href="https://calke96861.github.io/Hold-My-Beer-Releases/play/"><img src="Wipeout.png" width="32%" alt="A spectacular wipeout"></a>
 
 </div>
+
+### New in 0.1.18 · Fence Negotiations
+
+Buck hands Jett his beer. One low jump later, the fence is floating in the pool. Try **6 m and 14°** in Fence Negotiations and see where the tub ends up. Tap during Jett’s reaction for an instant retry.
+
+[![Buck passes Jett the can](PassCan.png)](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)
+
+[Watch both gameplay clips](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights) · [Build notes and file checksums](https://github.com/calke96861/Hold-My-Beer-Releases/releases/tag/v0.1.18)
+
+### Pick your rider
+
+<img src="BuckPicker.jpg" width="49%" alt="Buck on the rider selection screen"> <img src="JettPicker.jpg" width="49%" alt="Jett on the rider selection screen">
+
+In solo Pool Party with Standard rules, tap **Riders** to switch between Buck and Jett. Try the rider’s weight preset or switch to Stock to compare the same setup.
 
 ### Buck and Jett · Pool Party concept art
 
@@ -52,7 +66,7 @@ Choose **Modifiers → Hold Onto Your Hat** to turn on wind. The red flag flies 
 
 Choose **Pass the phone** for 2–8 players. Everyone gets three turns. Best landing wins, with a separate Chaos award for wipeouts.
 
-<img src="ReadyWind.jpg" width="49%" alt="A tailwind blows the flag right"> <img src="Rules.jpg" width="49%" alt="Modifier selection menu">
+<img src="Tailwind.png" width="49%" alt="A tailwind blows the flag right"> <img src="FenceHedge.png" width="49%" alt="Buck lands on the target while the tub goes under">
 
 ### Going for the extra 250 points?
 
@@ -60,6 +74,6 @@ Drag left to lift the nose or right to drop it. On a keyboard, use the arrow key
 
 ### Phone playtest
 
-Open the [browser game](https://calke96861.github.io/Hold-My-Beer-Releases/play/) in landscape for a quick run. The downloads are native Unity builds. Android requires a 64-bit ARM device. Existing playtest saves may not carry over. The Android APK is test-signed. The iPhone IPA requires Apple signing and provisioning before installation. Physical phone performance and tilt are still unverified.
+Open the [browser game](https://calke96861.github.io/Hold-My-Beer-Releases/play/) in landscape for a quick run. The downloads are native Unity builds. Android requires a 64-bit ARM device running Android 8 or newer. The iPhone build requires iOS 16 or newer. Existing playtest saves may not carry over. The Android APK is test-signed. The iPhone IPA requires Apple signing and provisioning before installation. Physical phone performance and tilt are still unverified.
 
 <p align="center"><img class="studio-logo" src="edgs.png" width="144" alt="Explosive Designs Game Studio"><br><strong>EXPLOSIVE DESIGNS GAME STUDIO</strong><br><em>Serious about having fun.</em></p>

@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><title>Hold My Beer • Backyard Mayhem</title>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><link rel="icon" href="../icon.png"><title>Hold My Beer • Backyard Mayhem</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#071c34;color:#fff5d8;font:700 18px system-ui;overflow:hidden;text-align:center;touch-action:none}
 main{position:fixed;inset:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);display:grid;place-items:center}
@@ -8,12 +8,12 @@ progress{display:block;margin:18px auto;accent-color:#ffca28;width:min(350px,80v
 @media(orientation:portrait){aside{display:grid;background:#071c34;place-content:center;position:fixed;inset:0;z-index:4}}
 </style>
 <main><canvas tabindex="0" id="game" aria-label="Backyard Mayhem stunt game"></canvas><section id="load"><img src="../edgs.png" alt="Explosive Designs Game Studio" style="display:block;width:70px;height:auto;margin:0 auto 8px"><b>HOLD MY BEER</b><progress max="1" value="0"></progress><div id="msg">Filling the pool…</div></section><aside><img src="../edgs.png" alt="Explosive Designs Game Studio" style="display:block;width:70px;height:auto;margin:0 auto 8px"><b>Turn your phone</b><p>Play in landscape to see the whole jump.</p></aside></main>
-<script src="Play.loader.js?v=017"></script>
+<script src="Play.loader.js?v=018"></script>
 <!--bundled-->
 <script>
 const canvas=document.querySelector('canvas'),load=document.querySelector('#load'),msg=document.querySelector('#msg')
 function fail(e){console.error(e);load.hidden=false;msg.textContent='Could not start the game. Try a current browser with WebGL 2. '+String(e).slice(0,130);document.title='Game load failed'}
-const source=name=>window.files?.[name]||name+"?v=017"
-const config={companyName:'Explosive Designs Game Studio',productName:'Hold My Beer',productVersion:'0.1.17',devicePixelRatio:Math.min(1.35,window.devicePixelRatio||1),dataUrl:source('Play.data'),frameworkUrl:source('Play.framework.js'),codeUrl:source('Play.wasm'),streamingAssetsUrl:'StreamingAssets',showBanner:(s,t)=>t==='error'?fail(s):console.warn(s)}
+const source=name=>window.files?.[name]||name+"?v=018"
+const config={companyName:'Explosive Designs Game Studio',productName:'Hold My Beer',productVersion:'0.1.18',devicePixelRatio:Math.min(1.35,window.devicePixelRatio||1),dataUrl:source('Play.data'),frameworkUrl:source('Play.framework.js'),codeUrl:source('Play.wasm'),streamingAssetsUrl:'StreamingAssets',showBanner:(s,t)=>t==='error'?fail(s):console.warn(s)}
 createUnityInstance(canvas,config,p=>{document.querySelector('progress').value=p;if(p>.85)msg.textContent='Checking the brakes…'}).then(instance=>{load.hidden=true;canvas.focus();document.title='Backyard Mayhem • Ready';window.player=instance}).catch(fail)
 </script></html>

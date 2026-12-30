@@ -1,5 +1,8 @@
 const get = id=>document.getElementById(id)
 const frames=[
+ ['FenceBreak','“That fence was already like that.”','Buck flies out as the pickets scatter'],
+ ['FenceHedge','The tub takes a dive','Buck reaches the target while the tub sinks'],
+ ['CanGlance','Jett checks the cargo','Jett looks down at the can'],
  ['Headwind','“Which way’s the wind?”','The scarlet range flag blows left above the pool'],
  ['Flight','Pool Party','Rider soaring toward the floating bullseye'],
  ['DoubleAir','Double Trouble','Rider leaving the blue second ramp'],
@@ -9,7 +12,7 @@ const frames=[
  ['Flip','“Which way is up?”','Rider upside down above the pool'],
  ['Wipeout','“I meant to do that.”','A splash just short of the target'],
  ['Victory','“Right on the money!”','Overhead view of the landing marker'],
- ['RiderReady','“One more run.”','Helmeted rider on the ramp']
+ ['RiderFlightJett','Jett takes the wheel','Jett takes flight in the yellow tub']
 ]
 let frame=0, timer
 const dots=frames.map((item,i)=>{
@@ -23,7 +26,7 @@ function select(i,manual=true){
  if(manual) clearInterval(timer)
  frame=(i+frames.length)%frames.length
  const [file,caption,alt]=frames[frame]
- get('shot').src=file+'.png?v=017'
+ get('shot').src=file+'.png?v=018'
  get('shot').alt=alt
  document.querySelector('figcaption').textContent=caption
  dots.forEach((b,j)=>b.setAttribute('aria-pressed',frame===j))

@@ -88,3 +88,14 @@ h1{width:min(78vw,350px);margin-bottom:-3px}.sash{width:min(77vw,350px);margin-b
 .concepts{width:90%}
 }
 @media(min-width:761px) and (max-width:1050px){.poster .art{top:36px;height:calc(100% - 36px);background-position:center,31% top}}
+.bill .sign-note{font-size:14px;font-weight:700;margin:4px auto 8px;color:#fff6d9;text-shadow:0 2px 3px #031429}
+.clips-link{display:inline-block;color:#ffdb5d;font-weight:800;text-decoration:underline;text-underline-offset:4px}
+.premiere{width:min(94%,1160px);margin:40px auto 48px;scroll-margin-top:16px}
+.premiere h2{font-size:clamp(26px,4vw,49px);line-height:1.1;margin-bottom:12px}
+.clips{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:22px auto}
+.clips article{background:#06152b;border:3px solid #ffd148;border-radius:16px;overflow:hidden;box-shadow:0 8px #020d23}
+.clips video{display:block;width:100%;height:auto;aspect-ratio:2;background:#04132b}
+.clips h3{margin:10px auto;font:bold italic clamp(18px,2vw,25px) system-ui}
+.dots{flex-wrap:wrap}
+@media(max-width:800px){.clips{grid-template-columns:1fr}.bill .sign-note{font-size:13px}}
+.clips.picks{width:min(92%,960px)}.picks img{border-radius:14px;border:2px solid #ffda89}
