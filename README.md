@@ -1,4 +1,4 @@
-<p align="center"><a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="Buck-Airborne.jpg" width="100%" alt="Hold My Beer"></a></p>
+<p align="center"><a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="media46/Poster.png" width="100%" alt="Hold My Beer"></a></p>
 
 <p align="center"><a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="homepage.svg" width="560" alt="Visit the Hold My Beer homepage"></a></p>
 
@@ -16,51 +16,36 @@
 
 # All gas, no brakes!
 
-**BACKYARD MAYHEM　★　BUILD 001　★　v0.1.18 R2**
+**BACKYARD MAYHEM　★　BUILD 19　★　v0.1.18 R3 · ART 46**
 
-**[▶ Watch Buck and Jett in action](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)　·　[Phone installation instructions](#phone-playtest)**
+**[▶ Watch Buck and Ginnie Rae in action](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)　·　[Phone installation instructions](#phone-playtest)**
 
 </div>
 
 <p align="center">
-<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.18-r2/Hold-My-Beer.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
-<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.18-r2/Hold-My-Beer-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a><br><b>iPhone IPA is unsigned. Signing required.</b>
+<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.18-r3/Hold-My-Beer.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
+<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.18-r3/Hold-My-Beer-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a><br><b>iPhone IPA is unsigned. Signing required.</b>
 </p>
 
 <div align="center">
 
 Pick your ramp height. Set the angle. Hit **Hold My Beer**.  
-Five courses. Six optional modifiers. One floating bullseye.
-
-<a href="https://calke96861.github.io/Hold-My-Beer-Releases/play/"><img src="Headwind.png" width="32%" alt="Scarlet range flag above the backyard pool"></a>
-<a href="https://calke96861.github.io/Hold-My-Beer-Releases/play/"><img src="Flip.png" width="32%" alt="Mid-flip above the backyard pool"></a>
-<a href="https://calke96861.github.io/Hold-My-Beer-Releases/play/"><img src="Wipeout.png" width="32%" alt="A spectacular wipeout"></a>
+Ten courses. Six optional modifiers. One floating bullseye.
 
 </div>
 
-### New in 0.1.18 R2 · Stick the flip
+### She saved the beer
 
-Peak rotation is 30% slower. Try Buck at **10 m and 22.8°** in Pool Party. Hold a hard lean through the turn and stick the landing for **250 style points**. Look for the gold star and bullseye on your phone.
+[![Buck in the yellow tub](media46/RiderFlightTuck46-Pool.png)](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)
+[![Ginnie Rae in Office Hours](media46/RiderFlightTuck46-Office.png)](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)
 
-### Fence Negotiations
+[Watch the fence crash and the office chair run](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights) · [Release notes and checksums](https://github.com/calke96861/Hold-My-Beer-Releases/releases/tag/v0.1.18-r3)
 
-Buck hands Jett his beer. One low jump later, the fence is floating in the pool. Try **6 m and 14°** in Fence Negotiations and see where the tub ends up. Tap during Jett’s reaction for an instant retry.
+### What's new in R3
 
-[![Buck passes Jett the can](PassCan.png)](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)
+Buck and Ginnie Rae have painted expressions, flowing fabric and leather gloves. Tap **Riders** in solo Pool Party to switch between [Buck](media46/BuckCard.jpg) and [Ginnie Rae](media46/GinnieCard.jpg).
 
-[Watch both gameplay clips](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights) · [Build notes and file checksums](https://github.com/calke96861/Hold-My-Beer-Releases/releases/tag/v0.1.18-r2)
-
-### Pick your rider
-
-<img src="BuckPicker.jpg" width="49%" alt="Buck on the rider selection screen"> <img src="JettPicker.jpg" width="49%" alt="Jett on the rider selection screen">
-
-In solo Pool Party with Standard rules, tap **Riders** to switch between Buck and Jett. Try the rider’s weight preset or switch to Stock to compare the same setup.
-
-### Buck and Jett · Pool Party concept art
-
-<img src="Jett-Launch.jpg" width="49%" alt="Jett at the starting line"> <img src="Buck-Wipeout.jpg" width="49%" alt="Buck misses but the tub sticks the landing">
-
-[Watch the current playtest](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)
+Five new courses join the original five. Thread the ring in **Donut Run**, knock down cans in **Curb Appeal**, swap the tub for a rolling chair in **Office Hours**, deliver a parcel in **Air Mail** and duck the laundry in **Wash Day**.
 
 ### Backyard Mayhem
 
@@ -69,8 +54,6 @@ Start with **Pool Party**, roll off a second ramp in **Double Trouble**, bounce 
 Choose **Modifiers → Hold Onto Your Hat** to turn on wind. The red flag flies right in a tailwind and left in a headwind. Try Choppy Water, Locked Ramp, Slippery When Wet, Shrinking Target or Questionable Decisions for a surprise each round.
 
 Choose **Pass the phone** for 2–8 players. Everyone gets three turns. Best landing wins, with a separate Chaos award for wipeouts.
-
-<img src="Tailwind.png" width="49%" alt="A tailwind blows the flag right"> <img src="FenceHedge.png" width="49%" alt="Buck lands on the target while the tub goes under">
 
 ### Going for the extra 250 points?
 

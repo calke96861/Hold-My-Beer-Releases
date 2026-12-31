@@ -1,18 +1,55 @@
 const get = id=>document.getElementById(id)
 const frames=[
- ['FenceBreak','“That fence was already like that.”','Buck flies out as the pickets scatter'],
- ['FenceHedge','The tub takes a dive','Buck reaches the target while the tub sinks'],
- ['CanGlance','Jett checks the cargo','Jett looks down at the can'],
- ['Headwind','“Which way’s the wind?”','The scarlet range flag blows left above the pool'],
- ['Flight','Pool Party','Rider soaring toward the floating bullseye'],
- ['DoubleAir','Double Trouble','Rider leaving the blue second ramp'],
- ['TrampolineAir','Trampoline','A bounce off the backyard trampoline'],
- ['FenceJump','Fence Negotiations','A close call over the breakaway fence'],
- ['DeliveryJump','Special Delivery','A strawberry cake rides on the front tray'],
- ['Flip','“Which way is up?”','Rider upside down above the pool'],
- ['Wipeout','“I meant to do that.”','A splash just short of the target'],
- ['Victory','“Right on the money!”','Overhead view of the landing marker'],
- ['RiderFlightJett','Jett takes the wheel','Jett takes flight in the yellow tub']
+ [
+  "media46/Art46-Pool",
+  "Pool Party",
+  "Pool Party in flight"
+ ],
+ [
+  "media46/Art46-Double",
+  "Double Trouble",
+  "Double Trouble in flight"
+ ],
+ [
+  "media46/Art46-Trampoline",
+  "Trampoline",
+  "Trampoline in flight"
+ ],
+ [
+  "media46/Art46-Fence",
+  "Fence Negotiations",
+  "Fence Negotiations in flight"
+ ],
+ [
+  "media46/Art46-Delivery",
+  "Special Delivery",
+  "Special Delivery in flight"
+ ],
+ [
+  "media46/Art46-Donut",
+  "Donut Run",
+  "Donut Run in flight"
+ ],
+ [
+  "media46/Art46-Curb",
+  "Curb Appeal",
+  "Curb Appeal in flight"
+ ],
+ [
+  "media46/Art46-Office",
+  "Office Hours",
+  "Office Hours in flight"
+ ],
+ [
+  "media46/Art46-Mail",
+  "Air Mail",
+  "Air Mail in flight"
+ ],
+ [
+  "media46/Art46-Wash",
+  "Wash Day",
+  "Wash Day in flight"
+ ]
 ]
 let frame=0, timer
 const dots=frames.map((item,i)=>{
@@ -26,7 +63,7 @@ function select(i,manual=true){
  if(manual) clearInterval(timer)
  frame=(i+frames.length)%frames.length
  const [file,caption,alt]=frames[frame]
- get('shot').src=file+'.png?v=018r2'
+ get('shot').src=file+'.png'
  get('shot').alt=alt
  document.querySelector('figcaption').textContent=caption
  dots.forEach((b,j)=>b.setAttribute('aria-pressed',frame===j))

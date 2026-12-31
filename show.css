@@ -3,8 +3,7 @@ body{margin:0;background:#06152b;color:#fff4d8;font:16px/1.5 "Avenir Next",syste
 img{display:block;width:100%}a,button{color:inherit;text-decoration:none;cursor:pointer;transition:filter .16s,translate .16s}
 button{font:inherit}button:hover,a:hover{filter:brightness(1.18);translate:0 -2px}
 .poster{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 73% 32%,#1f6195,transparent 49%),linear-gradient(#09152d,#103567 60%,#08182e)}
-.art,canvas{position:absolute;inset:0;z-index:-1;width:100%;height:100%}
-.art{background:linear-gradient(#06152b99,transparent 13%,transparent 86%,#06152be6),url(Daredevil.png) center 4% /cover;width:55%;mask-image:linear-gradient(90deg,black 65%,transparent)}
+canvas{position:absolute;inset:0;z-index:-1;width:100%;height:100%}
 canvas{pointer-events:none}
 header,nav,strong,.row,.reel,.dots{display:flex;align-items:center;justify-content:center;gap:14px}
 header{justify-content:space-between;padding:14px 4%;background:linear-gradient(#031028d9,transparent)}
@@ -44,16 +43,13 @@ footer{padding:20px 0 40px;font-size:13px}footer img{width:145px;margin:auto}foo
 .paused .sash b{animation:none}
 @media(max-width:760px){
 header{padding:10px 3%}nav{gap:5px}strong{font-size:11px;letter-spacing:1px;gap:4px}strong img{width:28px}nav button{font-size:12px;padding:5px 9px}#motion{width:30px}
-.art{width:100%;height:min(87vw,435px);background-position:center,center 7%;mask-image:linear-gradient(black 60%,transparent)}
 .bill{width:100%;padding:0 9px 24px;margin:max(100px,min(48vw,245px)) auto 0}
 h1{width:min(78vw,350px);margin-bottom:-3px}.sash{width:min(77vw,350px);margin-bottom:21px}.sash b{font-size:clamp(18px,5.6vw,25px)}
 .reel button{position:absolute;left:1%;width:37px;font-size:31px}.reel #next{right:1%;left:auto}figure{width:92%}
 .games .row{display:block}.games a{display:block;margin-bottom:12px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none}}
-.art{top:62px;height:calc(100% - 62px);background-position:center,center top}
 @media(max-width:760px){
-.art{top:49px;height:min(87vw,435px)}
 .bill{margin-top:min(54vw,265px)}
 }
 .edition{color:#fff0cc;font-weight:900;margin:-6px auto 22px}
@@ -70,7 +66,6 @@ h1{width:min(78vw,350px);margin-bottom:-3px}.sash{width:min(77vw,350px);margin-b
 .highlights video{display:block;width:100%;height:auto;aspect-ratio:2;object-fit:contain}
 
 /* Use the airborne painting as a continuous backdrop on wide displays. */
-.poster .art{top:0;height:100%;width:100%;mask-image:none;background:linear-gradient(90deg,transparent 29%,#06152b24 42%,#06152bdd 68%,#06152bf5),url(Buck-Airborne.jpg) 24% top / cover}
 .poster header{background:linear-gradient(#04112cee,transparent)}
 .poster .bill{width:50%}
 .concepts{width:min(94%,1130px);margin:26px auto 38px}
@@ -78,16 +73,14 @@ h1{width:min(78vw,350px);margin-bottom:-3px}.sash{width:min(77vw,350px);margin-b
 .concepts p{margin:4px auto 20px;font-size:16px}
 .prints{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .prints a{background:#ffebc7;padding:6px 6px 9px;color:#172b43;box-shadow:0 7px 0 #030e20;font:bold italic clamp(17px,2vw,24px) 'Avenir Next',sans-serif;line-height:1.3}
-.prints img{margin-bottom:8px;aspect-ratio:16/9;object-fit:cover}
+.prints img{margin-bottom:8px;aspect-ratio:2;object-fit:cover}
 .prints a:first-child{transform:rotate(-1deg)}
 .prints a:last-child{transform:rotate(1deg)}
 @media(max-width:760px){
-.poster .art{top:50px;height:56.25vw;background:linear-gradient(transparent 74%,#0e3058),url(Buck-Airborne.jpg) center / cover}
 .poster .bill{width:100%;margin-top:46vw}
 .prints{grid-template-columns:1fr;gap:22px}
 .concepts{width:90%}
 }
-@media(min-width:761px) and (max-width:1050px){.poster .art{top:36px;height:calc(100% - 36px);background-position:center,31% top}}
 .bill .sign-note{font-size:14px;font-weight:700;margin:4px auto 8px;color:#fff6d9;text-shadow:0 2px 3px #031429}
 .clips-link{display:inline-block;color:#ffdb5d;font-weight:800;text-decoration:underline;text-underline-offset:4px}
 .premiere{width:min(94%,1160px);margin:40px auto 48px;scroll-margin-top:16px}
@@ -99,3 +92,21 @@ h1{width:min(78vw,350px);margin-bottom:-3px}.sash{width:min(77vw,350px);margin-b
 .dots{flex-wrap:wrap}
 @media(max-width:800px){.clips{grid-template-columns:1fr}.bill .sign-note{font-size:13px}}
 .clips.picks{width:min(92%,960px)}.picks img{border-radius:14px;border:2px solid #ffda89}
+.marquee{display:grid;grid-template-columns: minmax(0,1.95fr) minmax(350px,1fr);align-items:center;max-width:1560px;margin:auto;padding:22px 3% 34px;gap:3%}
+.marquee h1{width:100%;margin:0;overflow:hidden;border:4px solid #ffedc5;border-radius:14px;transform:rotate(-1deg)}
+.marquee h1 img{height:auto}
+.marquee .bill{width:100%;padding:0;margin:0}
+.marquee .sash{width:85%;margin-bottom:18px}
+.marquee .sash b{font-size:clamp(21px,2vw,31px)}
+.marquee .stats{font-weight:950;text-transform:uppercase;letter-spacing:.08em;color:#ffe696;margin:0 auto 14px}
+.marquee .studio-platforms{grid-template-columns:1fr 1fr;gap:8px;margin:12px auto;max-width:450px}
+.marquee .play{font-size:clamp(20px,1.7vw,26px)}
+.marquee .help{margin:13px auto 6px}
+@media(max-width:960px){
+.marquee{display:block;max-width:740px;padding:12px 3% 22px}
+.marquee .bill{max-width:520px;margin:0 auto}
+.marquee .sash{margin:-10px auto 17px;width:74%}
+.marquee .sash b{font-size:clamp(17px,4vw,25px);padding:10px 0}
+.marquee .stats{font-size:14px}
+.marquee .studio-platforms{margin:10px auto}
+}
