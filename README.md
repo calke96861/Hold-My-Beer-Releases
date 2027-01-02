@@ -16,7 +16,7 @@
 
 # All gas, no brakes!
 
-**BACKYARD MAYHEM　★　BROWSER ART 53　★　MOBILE R3 · BUILD 19**
+**BACKYARD MAYHEM　★　BROWSER & iOS ART 53　★　iPHONE BUILD 20 · ANDROID BUILD 19**
 
 **[▶ Watch Buck and Ginnie Rae in action](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)　·　[Phone installation instructions](#phone-playtest)**
 
@@ -24,26 +24,26 @@
 
 <p align="center">
 <a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.18-r3/Hold-My-Beer.apk"><img src="mobile-apk.svg" width="46%" alt="Android APK — Download APK"></a>
-<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.18-r3/Hold-My-Beer-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a><br><b>iPhone IPA is unsigned. Signing required.</b>
+<a href="https://github.com/calke96861/Hold-My-Beer-Releases/releases/download/v0.1.18-ios20/Hold-My-Beer-53-unsigned.ipa"><img src="mobile-ipa.svg" width="46%" alt="iPhone IPA — Download IPA · Unsigned, signing required"></a><br><b>iPhone IPA is unsigned. Signing required.</b>
 </p>
 
 <div align="center">
 
 Pick your ramp height. Set the angle. Hit **Hold My Beer**.  
-Eleven browser courses. Three vehicles. Six optional modifiers. One floating bullseye.
+Eleven courses on iPhone and web. Three vehicles. Six optional modifiers. One floating bullseye.
 
 </div>
 
-### Princess Express · Browser exclusive
+### Princess Express · Browser and iPhone
 
 Tap the left arrow once from **Pool Party** to squeeze into a tiny pink ride-on. Try **10 m and 22.8°** to beat Buck’s 594. Look for the sliding chair lift, new tread details and wheels that slow as they hit water.
 
 [![Buck in Princess Express](media53/RiderFlightTuck53-Princess.jpg)](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)
-[![Ginnie Rae in Office Hours](media53/RiderFlightTuck53-Office.jpg)](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)
+[![Ginnie Rae in Princess Express](media53/GinniePrincess.jpg)](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)
 
-[Watch the pink ride-on jump and the office chair run](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights) · [Release notes and checksums](https://github.com/calke96861/Hold-My-Beer-Releases/releases/tag/v0.1.18-r3)
+[Watch the pink ride-on jump and the office chair run](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights) · [iPhone release and checksum](https://github.com/calke96861/Hold-My-Beer-Releases/releases/tag/v0.1.18-ios20) · [Android release and checksums](https://github.com/calke96861/Hold-My-Beer-Releases/releases/tag/v0.1.18-r3)
 
-### Mobile R3 · 10 courses
+### Android R3 · 10 courses
 
 Buck and Ginnie Rae have painted expressions, flowing fabric and leather gloves. Tap **Riders** in solo Pool Party to switch between [Buck](media53/BuckCard.jpg) and [Ginnie Rae](media53/GinnieCard.jpg).
 
