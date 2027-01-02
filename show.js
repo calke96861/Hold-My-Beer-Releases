@@ -1,52 +1,53 @@
 const get = id=>document.getElementById(id)
 const frames=[
+ ["media53/Art53-Princess","Princess Express","Buck flies over the pool in a pink ride-on"],
  [
-  "media46/Art46-Pool",
+  "media53/Art53-Pool",
   "Pool Party",
   "Pool Party in flight"
  ],
  [
-  "media46/Art46-Double",
+  "media53/Art53-Double",
   "Double Trouble",
   "Double Trouble in flight"
  ],
  [
-  "media46/Art46-Trampoline",
+  "media53/Art53-Trampoline",
   "Trampoline",
   "Trampoline in flight"
  ],
  [
-  "media46/Art46-Fence",
+  "media53/Art53-Fence",
   "Fence Negotiations",
   "Fence Negotiations in flight"
  ],
  [
-  "media46/Art46-Delivery",
+  "media53/Art53-Delivery",
   "Special Delivery",
   "Special Delivery in flight"
  ],
  [
-  "media46/Art46-Donut",
+  "media53/Art53-Donut",
   "Donut Run",
   "Donut Run in flight"
  ],
  [
-  "media46/Art46-Curb",
+  "media53/Art53-Curb",
   "Curb Appeal",
   "Curb Appeal in flight"
  ],
  [
-  "media46/Art46-Office",
+  "media53/Art53-Office",
   "Office Hours",
   "Office Hours in flight"
  ],
  [
-  "media46/Art46-Mail",
+  "media53/Art53-Mail",
   "Air Mail",
   "Air Mail in flight"
  ],
  [
-  "media46/Art46-Wash",
+  "media53/Art53-Wash",
   "Wash Day",
   "Wash Day in flight"
  ]
@@ -63,7 +64,7 @@ function select(i,manual=true){
  if(manual) clearInterval(timer)
  frame=(i+frames.length)%frames.length
  const [file,caption,alt]=frames[frame]
- get('shot').src=file+'.png'
+ get('shot').src=file+'.jpg'
  get('shot').alt=alt
  document.querySelector('figcaption').textContent=caption
  dots.forEach((b,j)=>b.setAttribute('aria-pressed',frame===j))

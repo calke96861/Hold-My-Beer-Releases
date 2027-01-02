@@ -1,10 +1,10 @@
-<p align="center"><a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="media46/Poster.png" width="100%" alt="Hold My Beer"></a></p>
+<p align="center"><a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="media53/Poster.jpg" width="100%" alt="Hold My Beer"></a></p>
 
 <p align="center"><a href="https://calke96861.github.io/Hold-My-Beer-Releases/"><img src="homepage.svg" width="560" alt="Visit the Hold My Beer homepage"></a></p>
 
 <p align="center">
 <a href="https://calke96861.github.io/Potato-Panic-Releases/"><img width="143" src="games/Potato-Panic-Releases.svg" alt="Potato Panic"></a>
-<a href="https://calke96861.github.io/LegalCrime2027-Releases/"><img width="143" src="games/LegalCrime2027-Releases.svg" alt="Legal Crime 2027"></a>
+<a href="https://calke96861.github.io/FriendOfOurs-Releases/"><img width="143" src="games/FriendOfOurs-Releases.svg" alt="Friend of Ours"></a>
 <a href="https://calke96861.github.io/Executive-Disorder-Releases/"><img width="143" src="games/Executive-Disorder-Releases.svg" alt="Executive Disorder"></a>
 <a href="https://calke96861.github.io/Back-It-Up-Releases/"><img width="143" src="games/Back-It-Up-Releases.svg" alt="Back It Up!"></a>
 <a href="https://calke96861.github.io/Core-Rush-Releases/"><img width="143" src="games/Core-Rush-Releases.svg" alt="Core Rush"></a>
@@ -16,7 +16,7 @@
 
 # All gas, no brakes!
 
-**BACKYARD MAYHEM　★　BUILD 19　★　v0.1.18 R3 · ART 46**
+**BACKYARD MAYHEM　★　BROWSER ART 53　★　MOBILE R3 · BUILD 19**
 
 **[▶ Watch Buck and Ginnie Rae in action](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)　·　[Phone installation instructions](#phone-playtest)**
 
@@ -30,22 +30,24 @@
 <div align="center">
 
 Pick your ramp height. Set the angle. Hit **Hold My Beer**.  
-Ten courses. Six optional modifiers. One floating bullseye.
+Eleven browser courses. Three vehicles. Six optional modifiers. One floating bullseye.
 
 </div>
 
-### She saved the beer
+### Princess Express · Browser exclusive
 
-[![Buck in the yellow tub](media46/RiderFlightTuck46-Pool.png)](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)
-[![Ginnie Rae in Office Hours](media46/RiderFlightTuck46-Office.png)](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)
+Tap the left arrow once from **Pool Party** to squeeze into a tiny pink ride-on. Try **10 m and 22.8°** to beat Buck’s 594. Look for the sliding chair lift, new tread details and wheels that slow as they hit water.
 
-[Watch the fence crash and the office chair run](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights) · [Release notes and checksums](https://github.com/calke96861/Hold-My-Beer-Releases/releases/tag/v0.1.18-r3)
+[![Buck in Princess Express](media53/RiderFlightTuck53-Princess.jpg)](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)
+[![Ginnie Rae in Office Hours](media53/RiderFlightTuck53-Office.jpg)](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights)
 
-### What's new in R3
+[Watch the pink ride-on jump and the office chair run](https://calke96861.github.io/Hold-My-Beer-Releases/#highlights) · [Release notes and checksums](https://github.com/calke96861/Hold-My-Beer-Releases/releases/tag/v0.1.18-r3)
 
-Buck and Ginnie Rae have painted expressions, flowing fabric and leather gloves. Tap **Riders** in solo Pool Party to switch between [Buck](media46/BuckCard.jpg) and [Ginnie Rae](media46/GinnieCard.jpg).
+### Mobile R3 · 10 courses
 
-Five new courses join the original five. Thread the ring in **Donut Run**, knock down cans in **Curb Appeal**, swap the tub for a rolling chair in **Office Hours**, deliver a parcel in **Air Mail** and duck the laundry in **Wash Day**.
+Buck and Ginnie Rae have painted expressions, flowing fabric and leather gloves. Tap **Riders** in solo Pool Party to switch between [Buck](media53/BuckCard.jpg) and [Ginnie Rae](media53/GinnieCard.jpg).
+
+Thread the ring in **Donut Run**, knock down cans in **Curb Appeal**, swap the tub for a rolling chair in **Office Hours**, deliver a parcel in **Air Mail** and duck the laundry in **Wash Day**.
 
 ### Backyard Mayhem
 
